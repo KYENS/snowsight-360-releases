@@ -1,0 +1,41 @@
+{
+  "name": "SnowSight 360 免費訂閱源",
+  "identifier": "com.snowsight360.releases",
+  "subtitle": "單板／雙板 360° AI 教練與 Insta360 即時骨架串流",
+  "description": "SnowSight 360 官方免費 SideStore / AltStore 安裝來源。不需 Mac 或付費開發者帳號，加入此訂閱源即可一鍵安裝與 Wi-Fi 自動續簽最新 IPA。",
+  "iconURL": "https://raw.githubusercontent.com/KYENS/snowsight-360-releases/main/icon.png",
+  "website": "https://github.com/KYENS/snowsight-360-releases",
+  "tintColor": "#00D4FF",
+  "apps": [
+    {
+      "name": "SnowSight 360",
+      "bundleIdentifier": "com.snowsight360.skicoach",
+      "developerName": "SnowSight 360 (KYENS)",
+      "subtitle": "Insta360 360° 骨架糾正與單板 KK 教材教練",
+      "localizedDescription": "SnowSight 360 專為 Insta360 X6 / X5 / X4 與單板／雙板滑雪打造：\n• 分頁一「360° Demo」：完整離線回放與 KK 姿勢規則展示。\n• 分頁二「Insta360 實機教練」：直接在 360° 串流畫面上疊加 Vision 全身骨架與「那就是個 KK」10 章節即時姿勢評分。\n• 支援「雪場自動模式」（非雪場自動待機不啟動教練）與「在家模式」（室內接 Insta360 練動作，純給姿勢建議）。",
+      "iconURL": "https://raw.githubusercontent.com/KYENS/snowsight-360-releases/main/icon.png",
+      "tintColor": "#00D4FF",
+      "category": "sports",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-18T11:08:16+08:00",
+          "size": 62622569,
+          "downloadURL": "https://github.com/KYENS/snowsight-360-releases/releases/download/v1.2.0/SnowSight360-iOS-unsigned.ipa",
+          "localizedDescription": "v1.2.0：\n1. Insta360 串流畫面直接疊加即時全身骨架與紅線異常部位提示。\n2. 雙分頁精簡設計（360° Demo vs Insta360 實機教練），切到串流模式即使用教練。\n3. 新增「雪場自動（非雪場不啟動教練）」與「在家模式（使用 Insta360 鏡頭，只針對姿勢與 KK 10 章節給建議）」。\n4. 全新冰峰＋電青 360° 光環 App 圖示。",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "連接 Insta360 相機 Wi-Fi (192.168.42.1) 即時串流",
+          "NSMotionUsageDescription": "讀取 6 軸 IMU 感測傾斜角與轉彎節奏",
+          "NSBluetoothAlwaysUsageDescription": "透過 BLE 喚醒 Insta360 相機與連接雪鏡／安全帽藍牙耳機",
+          "NSCameraUsageDescription": "備用相機隱私權宣告"
+        }
+      }
+    }
+  ],
+  "news": []
+}
